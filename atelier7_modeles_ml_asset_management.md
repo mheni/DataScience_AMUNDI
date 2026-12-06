@@ -1,7 +1,6 @@
 # Atelier 7 : Modèles de Machine Learning pour la gestion d'actifs
 
 **Public** : gérants d'actifs, analystes, data analysts (niveau intermédiaire en Python)
-**Durée** : 1 journée et demie (environ 9 h) ou 2 journées
 **Format** : notebook Jupyter / Google Colab, exercices guidés + corrections
 **Prérequis** : Atelier 1 (pandas), Atelier 5 (préparation des données), Atelier 6 (sélection de variables)
 
@@ -39,14 +38,14 @@
 | Module | Contenu | Durée |
 |---|---|---|
 | 0 | Mise en place et données | 20 min |
-| 1 | Baseline, régression logistique, métriques, seuil | 90 min |
-| 2 | Arbres, forêts, boosting, surapprentissage | 90 min |
-| 3 | Comparer les modèles par validation croisée | 60 min |
-| 4 | Réglage des hyperparamètres | 60 min |
-| 5 | Régression : estimer le montant de collecte | 70 min |
-| 6 | Clustering : segmenter les fonds | 60 min |
-| 7 | Interprétation et sauvegarde | 50 min |
-| 8 | Mini-projet : modèle de ciblage avec critère métier | 60 min |
+| 1 | Baseline, régression logistique, métriques, seuil | 60 min |
+| 2 | Arbres, forêts, boosting, surapprentissage | 60 min |
+| 3 | Comparer les modèles par validation croisée | 30 min |
+| 4 | Réglage des hyperparamètres | 30 min |
+| 5 | Régression : estimer le montant de collecte | 30 min |
+| 6 | Clustering : segmenter les fonds | 30 min |
+| 7 | Interprétation et sauvegarde | 30 min |
+| 8 | Mini-projet : modèle de ciblage avec critère métier | 30 min |
 | 9 | QCM et bilan | 15 min |
 
 ## Module 0 : Mise en place
