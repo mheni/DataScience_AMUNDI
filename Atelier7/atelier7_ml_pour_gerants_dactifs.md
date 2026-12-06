@@ -1,6 +1,6 @@
 # Atelier 7 : Le Machine Learning au service du gérant d'actifs
 
-**Public** : participants gérants d'actifs (asset managers), sans prérequis en mathématiques ni en Machine Learning
+**Public** : participants gérants d'actifs (asset managers)
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : bases de Python et de pandas (ateliers précédents)
 
