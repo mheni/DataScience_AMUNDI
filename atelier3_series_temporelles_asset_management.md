@@ -518,7 +518,9 @@ plt.show()
 7. Le beta d'un fonds vs indice vaut : a) corrélation/volatilité b) cov(fonds, indice)/var(indice) c) tracking error d) pente de la VL
 8. Une kurtosis supérieure à 0 indique : a) des queues plus épaisses que la normale b) une distribution plate c) l'absence de risque d) une asymétrie positive
 
+<details><summary>Correction</summary>
 **Corrigé** : 1-b, 2-b, 3-b, 4-b, 5-b, 6-b, 7-b, 8-a.
+</details>
 
 ## Bonnes pratiques
 
