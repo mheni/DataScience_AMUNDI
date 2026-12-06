@@ -1,0 +1,4 @@
+modele,cible,evaluation,remarque
+Régression multiple,flux_net_meur,R² = 0.82 ; erreur moyenne = 15.2 M EUR,référence naïve : 36.0 M EUR
+Arbre de décision,collecte_positive,précision 0.84 ; rappel 0.82 ; F1 0.83,profondeur 4
+K-Means,aucune (non supervisé),silhouette = 0.19,3 familles
