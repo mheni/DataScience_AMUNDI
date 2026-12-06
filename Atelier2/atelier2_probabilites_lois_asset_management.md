@@ -51,7 +51,7 @@ rng = np.random.default_rng(42)      # générateur reproductible
 - Bayes : \(P(F|E) = P(E|F)\,P(F) / P(E)\).
 - \(P(F)\) — Probabilité d'avoir 30 ans : la part des investisseurs qui ont 30 ans dans l'ensemble de la population étudiée.
 - \(P(E, F)\) — Probabilité de souscrire ET d'avoir 30 ans : la part des investisseurs qui cumulent les deux situations en même temps (avoir 30 ans et souscrire).
-- \(P(E \mid F)\) — Probabilité de souscrire SACHANT qu'on a 30 ans : la part des personnes de 30 ans qui souscrivent, uniquement parmi ceux qui ont 30 ans.
+- \(P(E | F)\) — Probabilité de souscrire SACHANT qu'on a 30 ans : la part des personnes de 30 ans qui souscrivent, uniquement parmi ceux qui ont 30 ans.
 ### Exercice 1.1 : simulation dépendante
 
 La probabilité de souscrire dépend de l'âge : 0,2 pour les 20 ans, 0,3 pour les 30 ans, puis 0,4, 0,5, 0,6 et 0,7.
