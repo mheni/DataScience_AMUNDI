@@ -19,21 +19,6 @@
 7. Analyser des flux dans le temps (`datetime`) et les visualiser avec matplotlib.
 8. Produire une fiche de synthèse exportable.
 
-## Correspondance avec les ateliers sources
-
-| Source | Notion d'origine | Transposition gestion d'actifs |
-|---|---|---|
-| Python101 | indentation, listes, slicing | séries de rendements mensuels |
-| Atelier 1 | `apply`, `lambda`, `math.sqrt` | variance → volatilité, annualisation |
-| Atelier 1 | `re.findall` | extraction d'ISIN, e-mails, téléphones |
-| Atelier 1 | `map`, `filter`, `range` | mois gagnants, carrés des rendements |
-| Atelier 2 | `read_csv`, `head`, `tail`, `shape`, `size` | chargement de l'univers de fonds |
-| Atelier 2 | colonnes, `iloc`, sous-DataFrame | extraction de colonnes clés |
-| Atelier 2 | `sort_values`, `value_counts`, bar, hist | répartition par classe, distribution SRI |
-| Programme Pandas | `cut`, filtres, `quantile` | tranches d'encours, fonds surperformants |
-| Programme Pandas | `groupby`, `agg` | performance et frais par classe d'actifs |
-| Programme Pandas | `datetime`, `pivot_table`, `merge` | collecte nette par canal, parts de canal |
-
 ## Déroulé
 
 | Module | Contenu | Durée |
