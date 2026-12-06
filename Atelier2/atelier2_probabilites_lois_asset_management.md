@@ -383,7 +383,9 @@ plt.show()
 7. La loi de Poisson modélise : a) un nombre d'événements dans un intervalle fixe b) un délai d'attente c) une somme de rendements d) un quantile
 8. Que fait `stats.poisson.sf(550, 500)` ? a) \(P(X=550)\) b) \(P(X\le 550)\) c) \(P(X>550)\) d) le quantile à 550
 
+<details><summary>Correction</summary>
 **Corrigé** : 1-b, 2-a, 3-b, 4-b, 5-b, 6-c, 7-a, 8-c.
+</details>
 
 ## Bonnes pratiques
 
