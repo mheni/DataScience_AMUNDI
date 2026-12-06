@@ -1,0 +1,8 @@
+colonne,problème,traitement,justification
+volatilite_pct,-999 = pas de donnée,remplacé par NaN puis médiane + indicateur,"valeur sentinelle, médiane robuste"
+domicile,"""NC"" déguisé","NaN puis mode, one-hot (drop first)","peu de modalités, sans ordre"
+esg_note,"NaN et ""n.d.""",mode puis encodage ordinal A à G,"variable ordinale, ordre explicite"
+frais_pct,manquants surtout en immobilier,médiane + indicateur (ou médiane par classe),manquement lié à la classe d'actifs
+encours_meur,asymétrique,médiane,moyenne sensible aux gros fonds
+equipe_gestion,une vingtaine de modalités,frequency encoding appris sur le train,évite une vingtaine de colonnes creuses
+isin,identifiant,exclu des variables explicatives,"aucune valeur prédictive, risque de surapprentissage"
