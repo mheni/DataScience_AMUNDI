@@ -518,7 +518,9 @@ plt.show()
 7. Winsoriser consiste à : a) supprimer les extrêmes b) ramener les extrêmes aux percentiles choisis c) remplacer par la moyenne d) trier la série
 8. Pourquoi détecter par classe d'actifs ? a) pour accélérer le code b) car une valeur normale pour une classe peut être aberrante pour une autre c) car pandas l'impose d) pour supprimer les doublons
 
+<details><summary>Correction</summary>
 **Corrigé** : 1-b, 2-a, 3-b, 4-b, 5-a, 6-b, 7-b, 8-b.
+</details>
 
 ## Bonnes pratiques
 
