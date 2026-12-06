@@ -1,0 +1,7 @@
+strategie,nb_variables,auc_cv_moyen,auc_cv_std,auc_test
+1_toutes,20,0.77,0.031,0.793
+2_propres,15,0.771,0.032,0.794
+3_propres+KBest6,6,0.777,0.031,0.798
+4_propres+RFE6,6,0.777,0.031,0.798
+5_propres+L1,8,0.775,0.033,0.795
+6_propres+Foret,8,0.775,0.032,0.797
