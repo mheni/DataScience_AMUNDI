@@ -17,21 +17,6 @@
 4. Comparer histogramme empirique et distribution théorique (uniforme, normale, exponentielle, binomiale, Poisson).
 5. Relier chaque loi à un phénomène de gestion d'actifs (rendements, délais, nombre d'ordres, mois gagnants).
 6. Estimer une probabilité de risque (VaR paramétrique, rachats massifs) par formule et par simulation de Monte-Carlo.
-
-## Correspondance avec les ateliers sources
-
-| Source | Notion d'origine | Transposition gestion d'actifs |
-|---|---|---|
-| Atelier 3 | population de 100 000 personnes par tranche d'âge | 100 000 investisseurs par tranche d'âge |
-| Atelier 3 | achat ou non | souscription à un fonds ou non |
-| Atelier 3 | P(E\|F), P(F), P(E), P(E,F) | probabilité de souscrire sachant la tranche d'âge |
-| Atelier 3 | cas indépendant (0,45), formule de Bayes | segmentation sans effet, retrouver P(âge \| souscripteur) |
-| Atelier 4 | loi uniforme | chocs aléatoires équiprobables |
-| Atelier 4 | loi normale | rendements annuels d'un fonds, VaR |
-| Atelier 4 | loi exponentielle | temps d'attente entre deux ordres |
-| Atelier 4 | loi binomiale (n=10, p=0,5) | nombre de mois gagnants sur 10 mois |
-| Atelier 4 | loi de Poisson (μ=500) | nombre d'ordres reçus dans la journée |
-
 ## Déroulé
 
 | Module | Contenu | Durée |
