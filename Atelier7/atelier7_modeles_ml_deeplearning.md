@@ -1,7 +1,6 @@
 # Atelier 7 : Modèles de Machine Learning et deep learning pour la gestion d'actifs
 
 **Public** : participants gérants d'actifs, analystes, data analysts (niveau intermédiaire en Python)
-**Durée** : 2 journées (environ 11 h, dont 2 h pour le deep learning avec Keras)
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : Atelier 1 (pandas), Atelier 5 (préparation des données), Atelier 6 (sélection de variables)
 
