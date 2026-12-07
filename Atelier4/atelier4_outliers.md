@@ -1,4 +1,4 @@
-# Atelier 4 : Détection et traitement des outliers dans les données de gestion d'actifs (version expliquée et commentée)
+# Atelier 4 : Détection et traitement des outliers dans les données de gestion d'actifs
 
 **Public** : participants gérants d'actifs, analystes, risk managers, équipes qualité de données (niveau débutant à intermédiaire)
 **Durée** : 1 journée (environ 6 h)
