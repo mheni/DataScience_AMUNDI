@@ -1,7 +1,6 @@
-# Atelier 2 : Probabilités et lois de probabilité appliquées à la gestion d'actifs (version commentée)
+# Atelier 2 : Probabilités et lois de probabilité appliquées à la gestion d'actifs
 
-**Public** : participants gérants d'actifs, analystes, risk managers (niveau débutant à intermédiaire en Python)
-**Durée** : 1 journée (environ 6 h)
+**Public** : participants gérants d'actifs, analystes, risk managers
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : Atelier 1 (Python, pandas, matplotlib)
 
