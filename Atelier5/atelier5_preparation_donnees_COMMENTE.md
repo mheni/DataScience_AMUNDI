@@ -1,7 +1,6 @@
-# Atelier 5 : Préparation des données : valeurs manquantes et encodage des variables catégorielles (version expliquée et commentée)
+# Atelier 5 : Préparation des données : valeurs manquantes et encodage des variables catégorielles
 
 **Public** : participants gérants d'actifs, analystes, data analysts (niveau débutant à intermédiaire en Python)
-**Durée** : 1 journée (environ 6 h 30)
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : Atelier 1 (pandas), Atelier 2 (moyenne, médiane, écart-type), Atelier 4 (outliers)
 
