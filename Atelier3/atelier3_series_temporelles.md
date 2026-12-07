@@ -1,7 +1,6 @@
-# Atelier 3 : Séries temporelles de valeurs liquidatives en gestion d'actifs (version expliquée et commentée)
+# Atelier 3 : Séries temporelles de valeurs liquidatives en gestion d'actifs 
 
-**Public** : participants gérants d'actifs, analystes, risk managers (niveau débutant à intermédiaire en Python)
-**Durée** : 1 journée (environ 6 h 30)
+**Public** : participants gérants d'actifs, analystes, risk managers
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : Atelier 1 (pandas, matplotlib) et Atelier 2 (moyenne, écart-type, lois de probabilité, VaR)
 
