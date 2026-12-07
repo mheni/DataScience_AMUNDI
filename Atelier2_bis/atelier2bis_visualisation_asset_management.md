@@ -341,7 +341,7 @@ plt.show()                                                       # affiche
 
 </details>
 
-# Module 3 : Histogramme, boîte à moustaches et violon *(types ajoutés)*
+# Module 3 : Histogramme, boîte à moustaches et violon 
 
 ## À quoi ça sert ?
 
@@ -519,7 +519,7 @@ plt.show()                                                        # affiche
 
 </details>
 
-# Module 5 : Nuage de points et bulles *(types ajoutés)*
+# Module 5 : Nuage de points et bulles **
 
 ## À quoi ça sert ?
 
@@ -1080,7 +1080,7 @@ plt.show()                                                                      
 - Utiliser l'**échelle logarithmique** pour des montants qui s'étalent sur plusieurs ordres de grandeur.
 - Un **tableau de bord** réunit les graphiques clés sur une page exportable.
 
-# Module 9 : Autres graphiques utiles *(types ajoutés)*
+# Module 9 : Autres graphiques utiles **
 
 Trois graphiques souvent demandés en gestion d'actifs, sur le même type de données.
 
