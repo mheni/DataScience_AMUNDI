@@ -1,7 +1,6 @@
 # Atelier 6 : Sélection de variables pour un modèle de gestion d'actifs
 
 **Public** : participants gérants d'actifs, analystes, data analysts (niveau intermédiaire en Python)
-**Durée** : 1 journée (environ 6 h 30)
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : Atelier 1 (pandas), Atelier 4 (outliers), Atelier 5 (préparation des données)
 
