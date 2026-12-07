@@ -1,0 +1,8 @@
+element,valeur
+objectif,Prédire une collecte nette positive à un trimestre
+modèle,HistGradientBoostingClassifier
+variables,"perf_1a_pct, perf_3a_ann_pct, volatilite_pct, frais_pct, esg_score, tracking_error_pct, encours_meur, anciennete_ans, classe_actifs, style"
+validation,"5 plis stratifiés sur le train, test isolé"
+seuil,"0.44 (gain 1 / coût 0,6)"
+AUC test,0.891
+limites,"données simulées, pas de dimension temporelle, à revalider sur historique réel"
