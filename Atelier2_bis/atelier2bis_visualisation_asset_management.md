@@ -14,7 +14,7 @@
 |---|---|---|---|
 | 1 | **Courbes** | Comment évolue la valeur d'un fonds ? 
 | 2 | **Barres**  | Comment comparer des catégories ? 
-| 3 | **Histogramme, boîte à moustaches, violon** *(ajoutés)* | Comment se répartissent les valeurs ? 
+| 3 | **Histogramme, boîte à moustaches, violon** | Comment se répartissent les valeurs ? 
 | 4 | **Camembert et anneau** | Quelle est la part de chaque composante ?  
 | 5 | **Nuage de points et bulles** | Quel lien entre deux ou trois variables ? 
 | 6 | **Heatmap (carte de chaleur)** | Où sont les valeurs fortes et faibles ? 
