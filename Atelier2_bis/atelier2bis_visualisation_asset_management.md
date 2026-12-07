@@ -1,7 +1,6 @@
 # Atelier 2 bis : Visualiser les données avec Python
 
 **Public** : participants gérants d'actifs (asset managers) et équipes en lien avec la clientèle
-**Durée** : 1 journée (environ 6 h 30)
 **Format** : notebook Jupyter / Google Colab, exercices guidés avec corrections
 **Prérequis** : bases de Python et de pandas (Atelier 1)
 
@@ -13,16 +12,16 @@
 
 | Module | Type de visualisation | Question à laquelle il répond | Durée |
 |---|---|---|---|
-| 1 | **Courbes** | Comment évolue la valeur d'un fonds ? | 60 min |
-| 2 | **Barres** *(ajouté)* | Comment comparer des catégories ? | 30 min |
-| 3 | **Histogramme, boîte à moustaches, violon** *(ajoutés)* | Comment se répartissent les valeurs ? | 50 min |
-| 4 | **Camembert et anneau** | Quelle est la part de chaque composante ? | 30 min |
-| 5 | **Nuage de points et bulles** *(ajoutés)* | Quel lien entre deux ou trois variables ? | 40 min |
-| 6 | **Heatmap (carte de chaleur)** | Où sont les valeurs fortes et faibles ? | 40 min |
-| 7 | **Visualisation 3D** et graphiques interactifs | Comment représenter trois variables ? | 40 min |
-| 8 | **Analyse et visualisation des données clients** | Qui sont nos clients, où est l'encours ? | 70 min |
-| 9 | **Autres graphiques utiles** *(ajoutés)* : aire empilée, cascade, radar | Évolution d'une composition, variation d'encours, profil multi-critères | 30 min |
-| 10 | Mini-projet, QCM, bilan | | 40 min |
+| 1 | **Courbes** | Comment évolue la valeur d'un fonds ? 
+| 2 | **Barres** *(ajouté)* | Comment comparer des catégories ? 
+| 3 | **Histogramme, boîte à moustaches, violon** *(ajoutés)* | Comment se répartissent les valeurs ? 
+| 4 | **Camembert et anneau** | Quelle est la part de chaque composante ?  
+| 5 | **Nuage de points et bulles** *(ajoutés)* | Quel lien entre deux ou trois variables ? 
+| 6 | **Heatmap (carte de chaleur)** | Où sont les valeurs fortes et faibles ? 
+| 7 | **Visualisation 3D** et graphiques interactifs | Comment représenter trois variables ? 
+| 8 | **Analyse et visualisation des données clients** | Qui sont nos clients, où est l'encours ? 
+| 9 | **Autres graphiques utiles** *(ajoutés)* : aire empilée, cascade, radar | Évolution d'une composition, variation d'encours, profil multi-critères 
+| 10 | Mini-projet, QCM, bilan | 
 
 ## Objectifs pédagogiques
 
