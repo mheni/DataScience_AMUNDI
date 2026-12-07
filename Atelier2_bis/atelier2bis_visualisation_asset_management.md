@@ -13,14 +13,14 @@
 | Module | Type de visualisation | Question à laquelle il répond | Durée |
 |---|---|---|---|
 | 1 | **Courbes** | Comment évolue la valeur d'un fonds ? 
-| 2 | **Barres** *(ajouté)* | Comment comparer des catégories ? 
+| 2 | **Barres**  | Comment comparer des catégories ? 
 | 3 | **Histogramme, boîte à moustaches, violon** *(ajoutés)* | Comment se répartissent les valeurs ? 
 | 4 | **Camembert et anneau** | Quelle est la part de chaque composante ?  
-| 5 | **Nuage de points et bulles** *(ajoutés)* | Quel lien entre deux ou trois variables ? 
+| 5 | **Nuage de points et bulles** | Quel lien entre deux ou trois variables ? 
 | 6 | **Heatmap (carte de chaleur)** | Où sont les valeurs fortes et faibles ? 
 | 7 | **Visualisation 3D** et graphiques interactifs | Comment représenter trois variables ? 
 | 8 | **Analyse et visualisation des données clients** | Qui sont nos clients, où est l'encours ? 
-| 9 | **Autres graphiques utiles** *(ajoutés)* : aire empilée, cascade, radar | Évolution d'une composition, variation d'encours, profil multi-critères 
+| 9 | **Autres graphiques utiles** : aire empilée, cascade, radar | Évolution d'une composition, variation d'encours, profil multi-critères 
 | 10 | Mini-projet, QCM, bilan | 
 
 ## Objectifs pédagogiques
